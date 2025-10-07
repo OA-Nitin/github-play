@@ -1,0 +1,24 @@
+# 🧠 Commit Message Template (Conventional Commits)
+# Format:
+# <type>(optional scope): <short summary>
+# [optional body]
+# [optional footer(s)]
+
+# Common types:
+# feat     → new feature
+# fix      → bug fix
+# docs     → documentation only
+# style    → formatting / whitespace
+# refactor → code improvement (no new feature)
+# perf     → performance improvement
+# test     → tests added/updated
+# chore    → maintenance / configs / deps
+# revert   → revert a previous commit
+
+# Example:
+# feat(form): add user details form with validation
+#
+# Adds validation for email, phone, and DOB.
+# Saves data to localStorage.
+#
+# Closes #42
